@@ -1,0 +1,62 @@
+name: trainr
+description: "A new Flutter project."
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  responsive_sizer: ^3.3.1
+  flutter_easyloading: ^3.0.5
+  dio: ^5.9.2
+  google_fonts: ^8.0.2
+  remixicon: ^4.9.1
+  logger: ^2.7.0
+  shimmer_animation: ^2.2.2+1
+  cached_network_image: ^3.4.1
+  get_storage:
+  dropdown_button2:
+  dotted_border:
+  google_maps_flutter:
+  wechat_assets_picker:
+  wechat_camera_picker:
+  intl:
+  file_picker:
+  path:
+  image:
+  path_provider:
+  url_launcher:
+  pro_image_editor:
+  image_picker:
+  croppy:
+  timeago:
+  webview_flutter:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  icons_launcher: ^3.0.3
+
+icons_launcher:
+  image_path: "assets/logo/app_icon.jpg"
+  platforms:
+    android:
+      enable: true
+    ios:
+      enable: true
+    web:
+      enable: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/logo/
